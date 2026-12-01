@@ -1,0 +1,70 @@
+[img]https://i.imgur.com/1EqyarL.png[/img]
+[HR][/HR]
+[img]https://i.imgur.com/j5BJcCL.png[/img]
+[code][h1]Overview[/h1]
+[list][h2]This mod allows you change and add building points where spawn vehicles[/h2][/list]
+[/code]
+
+[HR][/HR] 
+[h1]What’s Included[/h1]
+[list] 
+[*] Change position of existing spawn points
+[*] Add additional spawn points
+[*] Spawn vehicles from any side of once building to many different roads
+[*] Set point type: spawn, unspawn, spawn&unspawn
+[*] Set vehicles types for each point
+[*] Apply settings for all building of type
+[*] MoveIt integration - points data copied when you copy building
+[*] Translation into languages: Chinese, Danish, Dutch, Finnish, French, German, Hungarian, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Turkish
+[/list]
+
+[HR][/HR] 
+[h1]How activate[/h1]
+[olist]
+[*] Press Ctrl+P (You can change binding shortcut in mod settings)
+[*] Select building and click button on header of info panel [img]https://i.imgur.com/GPFONM6.png[/img]
+[/olist]
+
+[HR][/HR]
+[h1]Support[/h1]
+If you have any problems with mod or errors occur, you should describe your problem as much detailed as possible, comments like “mod does not work” will be ignored.
+Also, you should provide the game log, comments about errors without game log will be ignored too. Read [url=https://steamcommunity.com/sharedfiles/filedetails/?id=463645931]here[/url] how to share log. 
+
+Although, the best way to solve problems is joining to my discord and write to [b]#Support[/b] channel, unfortunately, steam comments is very useless for conversation. 
+
+[url=https://discord.gg/NnwhuBKMqj][h3]Join discord server[/h3]
+[img]https://i.imgur.com/bnDNN2x.png[/img][/url]
+
+[HR][/HR]
+[h1]Source code[/h1]
+[url=https://github.com/MacSergey/BuildingSpawnPoints][h3]Get from GitHub[/h3][img]https://i.imgur.com/DczUXYq.png[/img][/url]
+
+[HR][/HR]
+[h1]Translations[/h1]
+If you want to help improve existing translations or you want to translate into your own language (ask to add it to the translation project).
+[url=https://crowdin.com/project/macsergey-other-mods][h3]Translate on Crowdin[/h3][img]https://i.imgur.com/uG2NKvG.png[/img][/url]
+
+[HR][/HR]
+[h1]Thank you for your help in development and translation:[/h1]
+[list]
+[*] [url=https://steamcommunity.com/profiles/76561198855893485]Almi[/url] (Spanish translation)
+[*] Annyeong1 (Korean translation)
+[*] AQZ (Hungarian translation)
+[*] [url=https://steamcommunity.com/id/chameleonlifede/]Chamëleon[/url] (German translation)
+[*] [url=https://steamcommunity.com/id/citadino/]Citadino[/url] (Spanish translation)
+[*] [url=https://steamcommunity.com/id/claude_speed_]Claude_Speed[/url] (Chinese translation)
+[*] [url=https://steamcommunity.com/id/Dogg_One]Dogg1[/url] (Finnish translation)
+[*] [url=https://steamcommunity.com/profiles/76561198141193559]krzychu124[/url]
+[*] [url=https://steamcommunity.com/id/mrlojnat/]MrLojnat[/url] (French translation)
+[*] [url=https://steamcommunity.com/profiles/76561198153118551/]PELLQ[/url] (Turkish translation)
+[*] raistlin46 (Italian translation)
+[*] [url=https://steamcommunity.com/profiles/76561198087011973/]ristrettoridder[/url] (Dutch translation)
+[*] [url=https://steamcommunity.com/id/shg166yh/]shg166[/url] (Japanese translation)
+[*] Svis (French translation)
+[*] Strate (Danish translation)
+[*] [url=https://steamcommunity.com/id/Syvies/]Syvies[/url] (French translation)
+[*] [url=https://steamcommunity.com/id/teengamer37/]Teengamer 37[/url] (Romanian translation)
+[*] [url=https://steamcommunity.com/id/mrwoozie/]Woozie[/url] (Polish translation)
+[/list]
+
+[HR][/HR][i]For full transparency: I am an employee at Colossal Order, however this is my personal account and as such all opinions, content and contributions to the community reflect my own views and interests, and are not created nor maintained as part of my job. Like all user generated content, this is not officially supported content and should be used at your own risk.[/i]
